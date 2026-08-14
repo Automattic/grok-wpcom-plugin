@@ -9,6 +9,7 @@
   "repository": "https://github.com/Automattic/grok-wpcom-plugin",
   "homepage": "https://wordpress.com",
   "license": "GPL-2.0-or-later",
+  "logo": "assets/wordpress-logo-square.png",
   "keywords": [
     "wordpress.com",
     "wordpress",
