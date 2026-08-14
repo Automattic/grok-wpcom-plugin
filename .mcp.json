@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "wordpress-com": {
+      "type": "http",
+      "url": "https://public-api.wordpress.com/wpcom/v2/mcp/v1",
+      "note": "Official WordPress.com MCP server. Grok opens the WordPress.com OAuth authorization flow on first connection."
+    }
+  }
+}

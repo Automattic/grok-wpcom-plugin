@@ -1,0 +1,19 @@
+{
+  "name": "wordpress-com",
+  "version": "0.1.0",
+  "description": "Connect Grok Build to WordPress.com to manage sites and create editable WordPress content.",
+  "author": {
+    "name": "Automattic",
+    "url": "https://automattic.com"
+  },
+  "repository": "https://github.com/Automattic/grok-wpcom-plugin",
+  "homepage": "https://wordpress.com",
+  "license": "GPL-2.0-or-later",
+  "keywords": [
+    "wordpress.com",
+    "wordpress",
+    "content-management",
+    "site-management",
+    "mcp"
+  ]
+}
