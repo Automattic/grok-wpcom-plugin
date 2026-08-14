@@ -76,7 +76,3 @@ Validate the JSON files before publishing:
 python3 -m json.tool .grok-plugin/plugin.json >/dev/null
 python3 -m json.tool .mcp.json >/dev/null
 ```
-
-## License
-
-GPL-2.0-or-later. See [LICENSE](LICENSE).
